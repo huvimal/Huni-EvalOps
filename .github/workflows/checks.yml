@@ -31,6 +31,8 @@ jobs:
       - name: Start Ollama
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama || true
+          nohup ollama serve > ollama.log 2>&1 &
           for i in $(seq 60); do curl -fs http://127.0.0.1:11434/api/version && break || sleep 1; done
           ollama pull "$LLM_MODEL"
       - name: Ask the model every question in the suite
@@ -53,6 +55,8 @@ jobs:
       - name: Start Ollama
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama || true
+          nohup ollama serve > ollama.log 2>&1 &
           for i in $(seq 60); do curl -fs http://127.0.0.1:11434/api/version && break || sleep 1; done
           ollama pull qwen2.5:1.5b; ollama pull qwen2.5:0.5b; ollama pull qwen2.5:3b
       - name: Record every version
