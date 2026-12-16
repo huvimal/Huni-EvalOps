@@ -1,0 +1,1 @@
+Classify the Vietnamese request to a voice assistant. Answer with one word: alarm, audio, calendar, cooking, datetime, email, general, iot, lists, music, news, play, qa, recommendation, social, takeaway, transport, weather.

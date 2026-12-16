@@ -1,0 +1,3359 @@
+{
+ "suite_sha256": "e5574d0f7b0037bb7ef06326c82245b3718787383064e6ab5ff613ae59d5003a",
+ "target": {
+  "model": "qwen2.5:1.5b",
+  "prompt": "Classify the Vietnamese request to a voice assistant. Answer with exactly one word from this list and nothing else.\n- alarm\n- audio: volume\n- calendar\n- cooking: recipes\n- datetime: current time, time zones\n- email\n- general: jokes, small talk, anything else\n- iot: lights, plugs, cleaning robots, coffee machines\n- lists: to-do and shopping lists\n- music: music likes and settings\n- news\n- play: start music, radio, podcasts, audiobooks, games\n- qa: facts, definitions, currency, stocks, maths\n- recommendation: places, events and films nearby\n- social: social media posts\n- takeaway: food orders and delivery\n- transport: tickets, taxis, traffic, directions\n- weather",
+  "temperature": 0,
+  "max_tokens": 8
+ },
+ "samples": 1,
+ "created": "2026-12-16T15:04:49+00:00",
+ "results": {
+  "m001": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "play",
+     "failed": [],
+     "seconds": 3.985
+    }
+   ]
+  },
+  "m002": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.303
+    }
+   ]
+  },
+  "m003": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [],
+     "seconds": 0.325
+    }
+   ]
+  },
+  "m004": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.319
+    }
+   ]
+  },
+  "m005": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.727
+    }
+   ]
+  },
+  "m006": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.302
+    }
+   ]
+  },
+  "m007": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [],
+     "seconds": 0.313
+    }
+   ]
+  },
+  "m008": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "cooking: recipes",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.491
+    }
+   ]
+  },
+  "m009": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.42
+    }
+   ]
+  },
+  "m010": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.355
+    }
+   ]
+  },
+  "m011": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [],
+     "seconds": 0.356
+    }
+   ]
+  },
+  "m012": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.644
+    }
+   ]
+  },
+  "m013": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.28
+    }
+   ]
+  },
+  "m014": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.333
+    }
+   ]
+  },
+  "m015": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "takeaway",
+     "failed": [],
+     "seconds": 0.355
+    }
+   ]
+  },
+  "m016": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.494
+    }
+   ]
+  },
+  "m017": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.292
+    }
+   ]
+  },
+  "m018": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.472
+    }
+   ]
+  },
+  "m019": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "audio: volume",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.435
+    }
+   ]
+  },
+  "m020": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.358
+    }
+   ]
+  },
+  "m021": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.367
+    }
+   ]
+  },
+  "m022": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.323
+    }
+   ]
+  },
+  "m023": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.295
+    }
+   ]
+  },
+  "m024": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.323
+    }
+   ]
+  },
+  "m025": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "coffee",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.353
+    }
+   ]
+  },
+  "m026": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "transport",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.409
+    }
+   ]
+  },
+  "m027": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.746
+    }
+   ]
+  },
+  "m028": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [],
+     "seconds": 0.359
+    }
+   ]
+  },
+  "m029": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "volume",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.302
+    }
+   ]
+  },
+  "m030": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [],
+     "seconds": 0.334
+    }
+   ]
+  },
+  "m031": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.397
+    }
+   ]
+  },
+  "m032": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.315
+    }
+   ]
+  },
+  "m033": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "qa",
+     "failed": [],
+     "seconds": 0.293
+    }
+   ]
+  },
+  "m034": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.3
+    }
+   ]
+  },
+  "m035": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "viết ra câu hỏi của bạn để",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.693
+    }
+   ]
+  },
+  "m036": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.421
+    }
+   ]
+  },
+  "m037": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.684
+    }
+   ]
+  },
+  "m038": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "currency",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.361
+    }
+   ]
+  },
+  "m039": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "transport",
+     "failed": [],
+     "seconds": 0.358
+    }
+   ]
+  },
+  "m040": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.261
+    }
+   ]
+  },
+  "m041": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.304
+    }
+   ]
+  },
+  "m042": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.396
+    }
+   ]
+  },
+  "m043": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [],
+     "seconds": 0.478
+    }
+   ]
+  },
+  "m044": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "lists: to-do and shopping lists",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.705
+    }
+   ]
+  },
+  "m045": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "general",
+     "failed": [],
+     "seconds": 0.295
+    }
+   ]
+  },
+  "m046": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [],
+     "seconds": 0.355
+    }
+   ]
+  },
+  "m047": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.89
+    }
+   ]
+  },
+  "m048": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "iot",
+     "failed": [],
+     "seconds": 0.294
+    }
+   ]
+  },
+  "m049": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "food",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.524
+    }
+   ]
+  },
+  "m050": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.413
+    }
+   ]
+  },
+  "m051": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.891
+    }
+   ]
+  },
+  "m052": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.627
+    }
+   ]
+  },
+  "m053": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.315
+    }
+   ]
+  },
+  "m054": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [],
+     "seconds": 0.427
+    }
+   ]
+  },
+  "m055": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [],
+     "seconds": 0.333
+    }
+   ]
+  },
+  "m056": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [],
+     "seconds": 0.291
+    }
+   ]
+  },
+  "m057": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [],
+     "seconds": 0.414
+    }
+   ]
+  },
+  "m058": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.729
+    }
+   ]
+  },
+  "m059": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.332
+    }
+   ]
+  },
+  "m060": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [],
+     "seconds": 0.36
+    }
+   ]
+  },
+  "m061": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "general",
+     "failed": [],
+     "seconds": 0.301
+    }
+   ]
+  },
+  "m062": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.466
+    }
+   ]
+  },
+  "m063": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.413
+    }
+   ]
+  },
+  "m064": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "play",
+     "failed": [],
+     "seconds": 0.3
+    }
+   ]
+  },
+  "m065": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.511
+    }
+   ]
+  },
+  "m066": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.361
+    }
+   ]
+  },
+  "m067": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "iot",
+     "failed": [],
+     "seconds": 0.294
+    }
+   ]
+  },
+  "m068": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "remove",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.294
+    }
+   ]
+  },
+  "m069": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.759
+    }
+   ]
+  },
+  "m070": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.259
+    }
+   ]
+  },
+  "m071": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "iot",
+     "failed": [],
+     "seconds": 0.41
+    }
+   ]
+  },
+  "m072": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.408
+    }
+   ]
+  },
+  "m073": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.739
+    }
+   ]
+  },
+  "m074": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.415
+    }
+   ]
+  },
+  "m075": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [],
+     "seconds": 0.422
+    }
+   ]
+  },
+  "m076": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.394
+    }
+   ]
+  },
+  "m077": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.317
+    }
+   ]
+  },
+  "m078": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.299
+    }
+   ]
+  },
+  "m079": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [],
+     "seconds": 0.341
+    }
+   ]
+  },
+  "m080": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "shopping list",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.43
+    }
+   ]
+  },
+  "m081": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.341
+    }
+   ]
+  },
+  "m082": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.341
+    }
+   ]
+  },
+  "m083": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.762
+    }
+   ]
+  },
+  "m084": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.76
+    }
+   ]
+  },
+  "m085": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.875
+    }
+   ]
+  },
+  "m086": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.352
+    }
+   ]
+  },
+  "m087": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "delete",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.24
+    }
+   ]
+  },
+  "m088": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "city",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.29
+    }
+   ]
+  },
+  "m089": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "social",
+     "failed": [],
+     "seconds": 0.299
+    }
+   ]
+  },
+  "m090": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [],
+     "seconds": 0.352
+    }
+   ]
+  },
+  "m091": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "cooking: recipes",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.518
+    }
+   ]
+  },
+  "m092": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.708
+    }
+   ]
+  },
+  "m093": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.253
+    }
+   ]
+  },
+  "m094": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [],
+     "seconds": 0.325
+    }
+   ]
+  },
+  "m095": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.774
+    }
+   ]
+  },
+  "m096": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.347
+    }
+   ]
+  },
+  "m097": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "transport",
+     "failed": [],
+     "seconds": 0.327
+    }
+   ]
+  },
+  "m098": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.3
+    }
+   ]
+  },
+  "m099": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.358
+    }
+   ]
+  },
+  "m100": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.775
+    }
+   ]
+  },
+  "m101": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.291
+    }
+   ]
+  },
+  "m102": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.301
+    }
+   ]
+  },
+  "m103": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "movie",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.328
+    }
+   ]
+  },
+  "m104": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.418
+    }
+   ]
+  },
+  "m105": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.536
+    }
+   ]
+  },
+  "m106": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.312
+    }
+   ]
+  },
+  "m107": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.851
+    }
+   ]
+  },
+  "m108": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "qa",
+     "failed": [],
+     "seconds": 0.315
+    }
+   ]
+  },
+  "m109": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.36
+    }
+   ]
+  },
+  "m110": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.294
+    }
+   ]
+  },
+  "m111": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.832
+    }
+   ]
+  },
+  "m112": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.331
+    }
+   ]
+  },
+  "m113": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [],
+     "seconds": 0.48
+    }
+   ]
+  },
+  "m114": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.417
+    }
+   ]
+  },
+  "m115": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.331
+    }
+   ]
+  },
+  "m116": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.462
+    }
+   ]
+  },
+  "m117": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "audio: volume",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.466
+    }
+   ]
+  },
+  "m118": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "audio: volume",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.436
+    }
+   ]
+  },
+  "m119": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.761
+    }
+   ]
+  },
+  "m120": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.323
+    }
+   ]
+  },
+  "m121": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.469
+    }
+   ]
+  },
+  "m122": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "qa",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.523
+    }
+   ]
+  },
+  "m123": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "qa",
+     "failed": [],
+     "seconds": 0.377
+    }
+   ]
+  },
+  "m124": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "dictionary",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.271
+    }
+   ]
+  },
+  "m125": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.34
+    }
+   ]
+  },
+  "m126": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.684
+    }
+   ]
+  },
+  "m127": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.32
+    }
+   ]
+  },
+  "m128": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "directions",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.369
+    }
+   ]
+  },
+  "m129": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "qa",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.431
+    }
+   ]
+  },
+  "m130": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.565
+    }
+   ]
+  },
+  "m131": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.5
+    }
+   ]
+  },
+  "m132": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "play podcast",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.363
+    }
+   ]
+  },
+  "m133": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.528
+    }
+   ]
+  },
+  "m134": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "qa",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.241
+    }
+   ]
+  },
+  "m135": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.433
+    }
+   ]
+  },
+  "m136": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.321
+    }
+   ]
+  },
+  "m137": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.288
+    }
+   ]
+  },
+  "m138": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.325
+    }
+   ]
+  },
+  "m139": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.333
+    }
+   ]
+  },
+  "m140": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "qa",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.333
+    }
+   ]
+  },
+  "m141": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.322
+    }
+   ]
+  },
+  "m142": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [],
+     "seconds": 0.292
+    }
+   ]
+  },
+  "m143": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.429
+    }
+   ]
+  },
+  "m144": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.334
+    }
+   ]
+  },
+  "m145": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.294
+    }
+   ]
+  },
+  "m146": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.332
+    }
+   ]
+  },
+  "m147": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.694
+    }
+   ]
+  },
+  "m148": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "general",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.286
+    }
+   ]
+  },
+  "m149": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "play",
+     "failed": [],
+     "seconds": 0.301
+    }
+   ]
+  },
+  "m150": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [],
+     "seconds": 0.322
+    }
+   ]
+  },
+  "m151": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "cooking: recipes",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.49
+    }
+   ]
+  },
+  "m152": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "general",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.241
+    }
+   ]
+  },
+  "m153": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.865
+    }
+   ]
+  },
+  "m154": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.414
+    }
+   ]
+  },
+  "m155": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.332
+    }
+   ]
+  },
+  "m156": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [],
+     "seconds": 0.363
+    }
+   ]
+  },
+  "m157": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.291
+    }
+   ]
+  },
+  "m158": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.314
+    }
+   ]
+  },
+  "m159": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.354
+    }
+   ]
+  },
+  "m160": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.356
+    }
+   ]
+  },
+  "m161": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.52
+    }
+   ]
+  },
+  "m162": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.876
+    }
+   ]
+  },
+  "m163": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "cleaning",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.421
+    }
+   ]
+  },
+  "m164": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [],
+     "seconds": 0.36
+    }
+   ]
+  },
+  "m165": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.332
+    }
+   ]
+  },
+  "m166": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.357
+    }
+   ]
+  },
+  "m167": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.314
+    }
+   ]
+  },
+  "m168": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [],
+     "seconds": 0.287
+    }
+   ]
+  },
+  "m169": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.357
+    }
+   ]
+  },
+  "m170": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "twitter",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.32
+    }
+   ]
+  },
+  "m171": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [],
+     "seconds": 0.302
+    }
+   ]
+  },
+  "m172": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.322
+    }
+   ]
+  },
+  "m173": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.313
+    }
+   ]
+  },
+  "m174": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.332
+    }
+   ]
+  },
+  "m175": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "cooking: recipes",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.491
+    }
+   ]
+  },
+  "m176": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.333
+    }
+   ]
+  },
+  "m177": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "recipes",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.332
+    }
+   ]
+  },
+  "m178": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.364
+    }
+   ]
+  },
+  "m179": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.295
+    }
+   ]
+  },
+  "m180": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.352
+    }
+   ]
+  },
+  "m181": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.355
+    }
+   ]
+  },
+  "m182": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "cook",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.333
+    }
+   ]
+  },
+  "m183": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "transport",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.283
+    }
+   ]
+  },
+  "m184": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [],
+     "seconds": 0.357
+    }
+   ]
+  },
+  "m185": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.416
+    }
+   ]
+  },
+  "m186": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "color",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.359
+    }
+   ]
+  },
+  "m187": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.411
+    }
+   ]
+  },
+  "m188": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.696
+    }
+   ]
+  },
+  "m189": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.295
+    }
+   ]
+  },
+  "m190": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.301
+    }
+   ]
+  },
+  "m191": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.742
+    }
+   ]
+  },
+  "m192": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.332
+    }
+   ]
+  },
+  "m193": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.365
+    }
+   ]
+  },
+  "m194": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.332
+    }
+   ]
+  },
+  "m195": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "qa",
+     "failed": [],
+     "seconds": 0.294
+    }
+   ]
+  },
+  "m196": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.359
+    }
+   ]
+  },
+  "m197": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [],
+     "seconds": 0.363
+    }
+   ]
+  },
+  "m198": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.352
+    }
+   ]
+  },
+  "m199": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "currency",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.396
+    }
+   ]
+  },
+  "m200": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.602
+    }
+   ]
+  },
+  "m201": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.485
+    }
+   ]
+  },
+  "m202": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [],
+     "seconds": 0.363
+    }
+   ]
+  },
+  "m203": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "asia",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.343
+    }
+   ]
+  },
+  "m204": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.465
+    }
+   ]
+  },
+  "m205": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.334
+    }
+   ]
+  },
+  "m206": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [],
+     "seconds": 0.29
+    }
+   ]
+  },
+  "m207": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.291
+    }
+   ]
+  },
+  "m208": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.323
+    }
+   ]
+  },
+  "m209": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "transport",
+     "failed": [],
+     "seconds": 0.378
+    }
+   ]
+  },
+  "m210": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.47
+    }
+   ]
+  },
+  "m211": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "audio: volume",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.449
+    }
+   ]
+  },
+  "m212": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.494
+    }
+   ]
+  },
+  "m213": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "jokes",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.417
+    }
+   ]
+  },
+  "m214": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "transport",
+     "failed": [],
+     "seconds": 0.418
+    }
+   ]
+  },
+  "m215": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.356
+    }
+   ]
+  },
+  "m216": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.835
+    }
+   ]
+  },
+  "m217": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [],
+     "seconds": 0.391
+    }
+   ]
+  },
+  "m218": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.45
+    }
+   ]
+  },
+  "m219": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.695
+    }
+   ]
+  },
+  "m220": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "recipe",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.241
+    }
+   ]
+  },
+  "m221": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [],
+     "seconds": 0.34
+    }
+   ]
+  },
+  "m222": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "play",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.259
+    }
+   ]
+  },
+  "m223": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.694
+    }
+   ]
+  },
+  "m224": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "transport",
+     "failed": [],
+     "seconds": 0.323
+    }
+   ]
+  },
+  "m225": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.693
+    }
+   ]
+  },
+  "m226": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [],
+     "seconds": 0.481
+    }
+   ]
+  },
+  "m227": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.428
+    }
+   ]
+  },
+  "m228": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "play",
+     "failed": [],
+     "seconds": 0.312
+    }
+   ]
+  },
+  "m229": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.26
+    }
+   ]
+  },
+  "m230": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.639
+    }
+   ]
+  },
+  "m231": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.7
+    }
+   ]
+  },
+  "m232": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.395
+    }
+   ]
+  },
+  "m233": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.722
+    }
+   ]
+  },
+  "m234": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.491
+    }
+   ]
+  },
+  "m235": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.743
+    }
+   ]
+  },
+  "m236": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "volume",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.333
+    }
+   ]
+  },
+  "m237": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "qa",
+     "failed": [],
+     "seconds": 0.343
+    }
+   ]
+  },
+  "m238": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.525
+    }
+   ]
+  },
+  "m239": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.397
+    }
+   ]
+  },
+  "m240": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.38
+    }
+   ]
+  },
+  "m241": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.319
+    }
+   ]
+  },
+  "m242": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.751
+    }
+   ]
+  },
+  "m243": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "reminder",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.351
+    }
+   ]
+  },
+  "m244": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "lists",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.301
+    }
+   ]
+  },
+  "m245": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.283
+    }
+   ]
+  },
+  "m246": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.465
+    }
+   ]
+  },
+  "m247": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.359
+    }
+   ]
+  },
+  "m248": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [],
+     "seconds": 0.468
+    }
+   ]
+  },
+  "m249": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "cooking",
+     "failed": [],
+     "seconds": 0.359
+    }
+   ]
+  },
+  "m250": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.327
+    }
+   ]
+  },
+  "m251": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.43
+    }
+   ]
+  },
+  "m252": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.293
+    }
+   ]
+  },
+  "m253": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.302
+    }
+   ]
+  },
+  "m254": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "play",
+     "failed": [],
+     "seconds": 0.338
+    }
+   ]
+  },
+  "m255": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "audio: volume",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.496
+    }
+   ]
+  },
+  "m256": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.412
+    }
+   ]
+  },
+  "m257": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "play",
+     "failed": [],
+     "seconds": 0.283
+    }
+   ]
+  },
+  "m258": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.364
+    }
+   ]
+  },
+  "m259": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.493
+    }
+   ]
+  },
+  "m260": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.679
+    }
+   ]
+  },
+  "m261": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.356
+    }
+   ]
+  },
+  "m262": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "audio: volume",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.497
+    }
+   ]
+  },
+  "m263": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "transport",
+     "failed": [],
+     "seconds": 0.358
+    }
+   ]
+  },
+  "m264": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.452
+    }
+   ]
+  },
+  "m265": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "music",
+     "failed": [],
+     "seconds": 0.356
+    }
+   ]
+  },
+  "m266": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "cooking",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.509
+    }
+   ]
+  },
+  "m267": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.676
+    }
+   ]
+  },
+  "m268": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [],
+     "seconds": 0.473
+    }
+   ]
+  },
+  "m269": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [],
+     "seconds": 0.424
+    }
+   ]
+  },
+  "m270": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "football",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.358
+    }
+   ]
+  },
+  "m271": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.298
+    }
+   ]
+  },
+  "m272": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "qa",
+     "failed": [],
+     "seconds": 0.302
+    }
+   ]
+  },
+  "m273": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "transport",
+     "failed": [],
+     "seconds": 0.358
+    }
+   ]
+  },
+  "m274": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [],
+     "seconds": 0.414
+    }
+   ]
+  },
+  "m275": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.334
+    }
+   ]
+  },
+  "m276": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.428
+    }
+   ]
+  },
+  "m277": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.346
+    }
+   ]
+  },
+  "m278": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [],
+     "seconds": 0.367
+    }
+   ]
+  },
+  "m279": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "weather",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.356
+    }
+   ]
+  },
+  "m280": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.774
+    }
+   ]
+  },
+  "m281": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [],
+     "seconds": 0.299
+    }
+   ]
+  },
+  "m282": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.413
+    }
+   ]
+  },
+  "m283": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.495
+    }
+   ]
+  },
+  "m284": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "qa",
+     "failed": [],
+     "seconds": 0.263
+    }
+   ]
+  },
+  "m285": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "audio: volume",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.494
+    }
+   ]
+  },
+  "m286": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "iot",
+     "failed": [],
+     "seconds": 0.365
+    }
+   ]
+  },
+  "m287": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "currency",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.295
+    }
+   ]
+  },
+  "m288": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [],
+     "seconds": 0.432
+    }
+   ]
+  },
+  "m289": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.504
+    }
+   ]
+  },
+  "m290": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.29
+    }
+   ]
+  },
+  "m291": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.324
+    }
+   ]
+  },
+  "m292": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "datetime: current time, time zones",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.885
+    }
+   ]
+  },
+  "m293": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [],
+     "seconds": 0.266
+    }
+   ]
+  },
+  "m294": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [],
+     "seconds": 0.34
+    }
+   ]
+  },
+  "m295": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "alarm",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.362
+    }
+   ]
+  },
+  "m296": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "calendar",
+     "failed": [],
+     "seconds": 0.356
+    }
+   ]
+  },
+  "m297": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "recommendation",
+     "failed": [],
+     "seconds": 0.414
+    }
+   ]
+  },
+  "m298": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "news",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.317
+    }
+   ]
+  },
+  "m299": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "email",
+     "failed": [],
+     "seconds": 0.326
+    }
+   ]
+  },
+  "m300": {
+   "passed": false,
+   "samples": [
+    {
+     "answer": "car dealership",
+     "failed": [
+      "equals"
+     ],
+     "seconds": 0.348
+    }
+   ]
+  }
+ }
+}
