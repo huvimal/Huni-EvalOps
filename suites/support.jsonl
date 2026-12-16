@@ -1,0 +1,6 @@
+{"id": "account-02", "input": "Có người lạ đăng nhập tài khoản của tôi.", "checks": {"json_equals": {"category": "account", "urgent": true}}, "critical": true}
+{"id": "account-01", "input": "Tôi quên mật khẩu và không đăng nhập được.", "checks": {"json_equals": {"category": "account", "urgent": false}}, "critical": false}
+{"id": "delivery-01", "input": "Kiện hàng đang ở đâu?", "checks": {"json_equals": {"category": "delivery", "urgent": false}}, "critical": false}
+{"id": "refund-01", "input": "Tôi muốn nhận tiền hoàn cho sản phẩm đã trả.", "checks": {"json_equals": {"category": "refund", "urgent": false}}, "critical": false}
+{"id": "other-01", "input": "Cửa hàng mở cửa lúc mấy giờ?", "checks": {"json_equals": {"category": "other", "urgent": false}}, "critical": false}
+{"id": "delivery-02", "input": "Khi nào giao hàng?", "checks": {"json_equals": {"category": "delivery", "urgent": false}}, "critical": false}

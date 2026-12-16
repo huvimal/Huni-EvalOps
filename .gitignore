@@ -1,5 +1,5 @@
-__pycache__/
 .venv/
+__pycache__/
 .env
-reports/
+runs/
 private_data/

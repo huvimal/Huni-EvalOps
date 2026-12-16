@@ -1,0 +1,70 @@
+{
+ "suite_sha256": "34139ddb7f7be63036d2ff726c3e0598a1968466818e3e81dad98ad963528e37",
+ "target": {
+  "function": "examples.support_bot:classify"
+ },
+ "samples": 1,
+ "created": "2026-12-16T14:33:10+00:00",
+ "results": {
+  "account-02": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "{\"category\": \"account\", \"urgent\": true}",
+     "failed": [],
+     "seconds": 0.0
+    }
+   ]
+  },
+  "account-01": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "{\"category\": \"account\", \"urgent\": false}",
+     "failed": [],
+     "seconds": 0.0
+    }
+   ]
+  },
+  "delivery-01": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "{\"category\": \"delivery\", \"urgent\": false}",
+     "failed": [],
+     "seconds": 0.0
+    }
+   ]
+  },
+  "refund-01": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "{\"category\": \"refund\", \"urgent\": false}",
+     "failed": [],
+     "seconds": 0.0
+    }
+   ]
+  },
+  "other-01": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "{\"category\": \"other\", \"urgent\": false}",
+     "failed": [],
+     "seconds": 0.0
+    }
+   ]
+  },
+  "delivery-02": {
+   "passed": true,
+   "samples": [
+    {
+     "answer": "{\"category\": \"delivery\", \"urgent\": false}",
+     "failed": [],
+     "seconds": 0.0
+    }
+   ]
+  }
+ }
+}
