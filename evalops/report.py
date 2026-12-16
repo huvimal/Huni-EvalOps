@@ -36,7 +36,7 @@ STYLE = """:root{color-scheme:light dark;--line:light-dark(#dde2e5,#343b40);--so
 body{font:16px/1.5 system-ui,sans-serif;max-width:1040px;margin:40px auto;padding:0 20px;background:light-dark(#fff,#15191c);color:light-dark(#1b2125,#e6eaec)}
 h1{font-size:30px;margin:0 0 8px}h2{font-size:19px;margin:40px 0 8px}.blocked{color:var(--bad)}.passed{color:var(--good)}.unclear{color:var(--wait)}p{max-width:70ch}
 .wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;vertical-align:top;padding:10px 16px 10px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
-th{font-size:14px;color:var(--soft)}.n{text-align:right}svg{width:100%;max-width:640px;height:auto;display:block;margin:20px 0}svg text{font-size:13px;fill:var(--soft)}"""
+td:first-child{white-space:nowrap}th{font-size:14px;color:var(--soft)}.n{text-align:right}svg{width:100%;max-width:640px;height:auto;display:block;margin:20px 0}svg text{font-size:13px;fill:var(--soft)}"""
 
 
 def interval_svg(low: float, high: float, change: float, margin: float) -> str:

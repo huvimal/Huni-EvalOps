@@ -42,7 +42,7 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with: {name: evaluation, path: runs/}
-  # Label "experiments": record a baseline and compare it with versions known to be the same or worse.
+  # Label "experiments": record a baseline and compare it with five changed versions.
   experiments:
     if: github.event.action == 'labeled' && github.event.label.name == 'experiments'
     runs-on: ubuntu-latest
